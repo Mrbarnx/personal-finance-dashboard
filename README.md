@@ -1,5 +1,36 @@
 # Vue 3 + TypeScript + Vite
 
-This template should help get you started developing with Vue 3 and TypeScript in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+# 💰 FinanceFlow – Personal Finance Dashboard
 
-Learn more about the recommended Project Setup and IDE Support in the [Vue Docs TypeScript Guide](https://vuejs.org/guide/typescript/overview.html#project-setup).
+> A clean, responsive Vue 3 dashboard for tracking income/expenses with real-time balance updates and category-based filtering. Built with TypeScript and Tailwind CSS – all data persists locally via `localStorage`.
+
+![Dashboard Preview](https://via.placeholder.com/800x400/1e293b/ffffff?text=FinanceFlow+Preview) <!-- Replace with actual screenshot -->
+
+## 🌟 Features
+- **Real-time balance tracking** – Instant updates as transactions change
+- **Transaction management** – Add/delete income & expenses with category tagging
+- **Smart filtering** – View transactions by category (Food, Bills, Entertainment, etc.)
+- **Zero-config persistence** – All data saved automatically to browser `localStorage`
+- **Mobile-first UI** – Fully responsive design for all devices
+- **Dark/light mode** – Auto-adapts to system preferences
+
+## ⚙️ Tech Stack
+| Category       | Technologies                                                                 |
+|----------------|------------------------------------------------------------------------------|
+| Core Framework | [Vue 3](https://vuejs.org) (Composition API) + [TypeScript](https://www.typescriptlang.org) |
+| Styling        | [Tailwind CSS](https://tailwindcss.com) + [Headless UI](https://headlessui.com)             |
+| Tooling        | [Vite](https://vite.dev) (blazing fast dev server) + [Pinia](https://pinia.vuejs.org) (state management) |
+| Persistence    | `localStorage` API (no backend required)                                    |
+| Quality        | ESLint + Prettier + TypeScript strict mode                                   |
+
+## 🚀 Quick Start
+```bash
+# Clone repo
+git clone https://github.com/your-username/financeflow.git
+cd financeflow
+
+# Install dependencies
+npm install
+
+# Start dev server (port 5173)
+npm run dev
